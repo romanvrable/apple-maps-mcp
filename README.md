@@ -1,4 +1,4 @@
-> **Moved:** This repository has been consolidated and rewritten in Rust in [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers/tree/main/crates/apple-maps-mcp) and is now archived.
+> **Archived:** This macOS-oriented repository is retired and no longer maintained. Active OS-agnostic MCP servers live in [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers).
 
 # apple-maps-mcp
 
