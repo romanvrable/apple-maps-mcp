@@ -1,3 +1,5 @@
+> **Moved:** This repository has been consolidated and rewritten in Rust in [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers/tree/main/crates/apple-maps-mcp) and is now archived.
+
 # apple-maps-mcp
 
 [![Tests](https://github.com/izecell/apple-maps-mcp/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/izecell/apple-maps-mcp/actions/workflows/test.yml)
